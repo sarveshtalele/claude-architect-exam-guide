@@ -102,6 +102,7 @@ Start here if you're new to the Claude ecosystem.
 | Anthropic courses (API, prompting, tool use) | Anthropic | [github.com/anthropics/courses](https://github.com/anthropics/courses) |
 | All Anthropic courses | Anthropic (Skilljar) | [anthropic.skilljar.com](https://anthropic.skilljar.com/) |
 | Free CCA-F readiness diagnostic (10 questions, scored by domain) | CCA Practice Platforms | [claudecertifiedarchitects.com/diagnostic](https://www.claudecertifiedarchitects.com/diagnostic/) |
+| Free practice for CCAR-F and CCAR-P: timed mock exams, a diagnostic, and a list of where the exam guide and today's docs differ | ClaudeArena | [claudearena.dev](https://claudearena.dev) |
 
 ---
 
